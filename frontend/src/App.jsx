@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import "./App.css";
 
-const API_URL = "http://localhost:5000";
+const API_URL = "https://medislot-66gn.onrender.com";
 
 function getLocalDate() {
   const today = new Date();
@@ -659,7 +659,7 @@ const [slotDate, setSlotDate] = useState("2026-12-23");
     : undefined;
 
           try {
-            const response = await fetch(`http://localhost:5000${requestPath}`, {
+            const response = await fetch(`https://medislot-66gn.onrender.com${requestPath}`, {
   method,
   headers: {
     "Content-Type": "application/json"
